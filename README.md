@@ -6,8 +6,9 @@
 
 Entry for the make.fun bounty "Caught Red-Handed: The Guilty Cat".
 
-`main.py` (Pillow) draws one flat-cartoon frame at 2x and downscales it to a
-1024x1024 PNG at `/output/entry.png`: a huge orange cat with flattened ears and
+`main.py` (pure Python standard library, no third-party imports) rasterises
+one flat-cartoon frame at 2x by hand, downscales it, and writes a
+1024x1024 PNG to `$MAKEFUN_OUTPUT_DIR/entry.png` (fallback `/output/entry.png`): a huge orange cat with flattened ears and
 enormous eyes sliding away from the evidence, one coffee-stained paw still
 resting on the tipped mug it claims never to have seen, coffee pouring into a
 puddle, and a trail of brown paw prints leading straight back to the culprit.
